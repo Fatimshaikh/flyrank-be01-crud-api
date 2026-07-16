@@ -1,5 +1,6 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
+from typing import Optional
 
 app = FastAPI()
 
@@ -35,7 +36,7 @@ def get_task(task_id: int):
 next_id = 4
 
 class TaskCreate(BaseModel):
-    title: str
+    title: Optional[str] = None
 
 @app.post("/tasks", status_code=201)
 def create_task(task: TaskCreate):
