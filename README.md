@@ -50,7 +50,7 @@ content-type: application/json
 ```
 ## Swagger UI
 
-![Swagger UI](screenshots/swagger.png)
+![Swagger UI](screenshots/swagger-overview.png)
 
 ## Notes
 
